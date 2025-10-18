@@ -1,0 +1,77 @@
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+}
+
+
+header {
+    padding: 2rem 1rem;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1rem;
+    color: #ddd;
+}
+
+/* Grid layout for labs */
+.lab-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Lab card styling */
+.lab-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.lab-card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.lab-card h2 {
+    margin: 0.5rem 0;
+    color: #00c9ff;
+}
+
+.lab-card a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #00c9ff;
+    color: #000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.lab-card a:hover {
+    background: #92f9fe;
+}
+
+/* Footer */
+footer {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.4);
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
