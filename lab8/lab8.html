@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Auto-Update Content</h4>
+    <P> The following content updates automaticall every 5 seconds.
+    </P>
+    <code>Today's quote : </code>
+    <div id="quote">...</div>
+
+
+
+</body>
+<script src="lab8.js">
+      async function loadQuote() {
+      try {
+        let response = await fetch("https://api.adviceslip.com/advice");
+        let data = await response.json();
+        document.getElementById("quote").innerText = data.slip.advice;
+      } catch (error) {
+        document.getElementById("quote").innerText = "Error loading data.";
+      }
+    }
+
+    loadData();
+    setInterval(loadData, 5000);
+</script>
+</html>

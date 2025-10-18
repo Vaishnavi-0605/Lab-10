@@ -1,0 +1,16 @@
+
+    body {
+      background-color: #e6f7ff;
+      font-family: Verdana, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #data {
+      font-size: 20px;
+      color: #006699;
+      margin-top: 20px;
+    }
+    p {
+      font-size: 18px;
+      color: #333;
+    }

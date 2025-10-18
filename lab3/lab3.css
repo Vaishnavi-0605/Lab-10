@@ -1,0 +1,52 @@
+body{
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: yellow;
+    border: 2px solid yellowgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content ;
+    width: fit-content ;
+    padding: 30px;
+    margin: 40px;
+}
+.form-container{
+    display: block;
+}
+.info{
+    width: 200px;
+    border: 1px solid rgb(253, 183, 18);
+    border-radius: 50px;
+}
+.orders, .gender{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+input{
+    padding: 10px;
+    margin: 10px;
+}
+label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+}
+.sub-button{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+
+}
+#click{
+    border: none;
+    background-color: rgb(249, 144, 24);
+    font-weight: bold;
+    border-radius: 5px;
+    
+}

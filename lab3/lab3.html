@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./lab3.css"/>
+</head>
+<body>
+
+   <div class="container">
+      <div class="form-container">
+         <form>
+            <div class="personal-info">
+               <input type="text" name="name" placeholder="Enter your name" class="info" required minlength="3" maxlength="15"/> <br>
+               <input type="number" name="ph no" placeholder="Enter your contact" class="info" required minlength="10"/>
+            </div>
+
+             <div class="gender">
+            <ul  style="list-style-type: none;">
+               <li>
+                  <input type="radio" id="female" name="gender" value="female" required/>
+         <label for="female">Female</label>
+               </li>
+               <li>
+                  <input type="radio" id="male" name="gender" value="male" required/>
+         <label for="male">Male</label>
+               </li>
+            </ul>
+        </div>
+
+            <div class="orders">
+               <div class="snacks">
+               <label>Choose your snacks : </label>
+               <ul  style="list-style-type: none;">
+               <li><label for="pizza">Pizza</label>
+                <input type="checkbox" name="food" value="Pizza" id="pizza"/> </li>
+                <li><label for="burger">Burger</label>
+                <input type="checkbox" name="food" value="Burger" id="burger"/> </li>
+                <li><label for="pasta">Pasta</label> 
+                <input type="checkbox" name="food" value="Pasta" id="pasta"/>  </li>
+                </ul>
+
+               </div>
+
+               <div class="drinks">
+                  <label for="drinks">Choose your drink</label>
+                  <select name="drinks">
+                     <option value="water">Water</option>
+                     <option value="Cold Coffee"> Cold Coffee </option>
+                     <option value="tea">Tea</option>
+                     <option value="soda">Soda</option> 
+                  </select>
+               </div>
+            </div>
+
+
+           <div class="sub-button">
+             <input type="submit" value="submit" id="click"/>
+           </div>
+
+         </form>
+      </div>
+   </div>
+   <!-- <div class="container">
+    <div class="form-container">
+         <form>
+        <input type="text" name="name" placeholder="Enter your name" required minlength="3" maxlength="20" id="name-of-customer"/>
+
+        <div class="gender">
+         <input type="radio" id="female" name="gender" value="female" required/>
+         <label for="female">Female</label>
+
+         <input type="radio" id="male" name="gender" value="male" required/>
+         <label for="male">Male</label>
+        </div>
+        
+        <div class="snack-options">
+        <p> Choose your Snacks</p>
+        <ul>
+             <li>
+                <input type="checkbox" id="pizza" name="food" value="pizza"> Pizza
+             </li>
+             <li>
+                <input type="checkbox" id="burger" name="food" value="burger"> Burger
+             </li>
+             <li>
+                 <input type="checkbox" id="Maggi" value="food" name="food"> Maggi 
+             </li>
+        </div>
+        </ul>
+
+        <label for="drink">Choose your beverage</label>
+        <select id="drink" name="drink">
+          <option value="water">Water</option>
+          <option value="Cold Coffee">Cold Coffee</option>
+          <option value="Tea">Tea</option>
+          <option value="Soda">Soda</option>
+          <option value="Maaza">Maaza</option>
+        </select>
+        
+        <input type="submit" value="submit" id="sub-button"/>
+    </form> -->
+    </div>
+   </div>
+</body>
+</html>
